@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1a0533"/>
+      <stop offset="100%" stop-color="#0F0F1A"/>
+    </radialGradient>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#bg)" stroke="#2D1052" stroke-width="1.5"/>
+  <!-- Brain outline - simplified stylized -->
+  <path d="M50 22 C38 22 30 30 30 40 C26 40 22 44 22 49 C22 56 27 60 33 60 C33 65 37 70 42 71 C42 75 45 78 50 78 C55 78 58 75 58 71 C63 70 67 65 67 60 C73 60 78 56 78 49 C78 44 74 40 70 40 C70 30 62 22 50 22Z" fill="none" stroke="#6B21A8" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Brain center divider -->
+  <line x1="50" y1="23" x2="50" y2="77" stroke="#2D1052" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <!-- Left hemisphere highlight -->
+  <path d="M50 32 C44 32 38 36 36 42 C34 42 32 44 32 47 C32 51 35 54 38 54" fill="none" stroke="#8B5CF6" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Right hemisphere highlight -->
+  <path d="M50 32 C56 32 62 36 64 42 C66 42 68 44 68 47 C68 51 65 54 62 54" fill="none" stroke="#8B5CF6" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- EEG pulse wave across the bottom -->
+  <polyline points="18,65 26,65 30,55 34,75 38,65 42,65 46,60 50,70 54,55 58,65 62,65 66,68 70,62 74,65 82,65" fill="none" stroke="url(#pulse)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center eye / focus dot -->
+  <circle cx="50" cy="50" r="3.5" fill="#22D3EE" opacity="0.9"/>
+  <circle cx="50" cy="50" r="1.5" fill="#ffffff"/>
+</svg>

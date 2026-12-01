@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mindpulse-logo.svg" alt="MindPulse AI Logo" width="110">
+</p>
+
 # 👁️ MindPulse AI: 3D Cognitive Attention & Proctoring Studio
 
 <p align="center">
